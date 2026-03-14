@@ -1,0 +1,1 @@
+[2025-12-30 16:34:50,561] INFO - Module `model_trainer` executed directly. To run training use the pipeline or: python -m src.components.model_trainer

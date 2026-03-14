@@ -1,0 +1,43 @@
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# IDE/project settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Large data files (ignore raw datasets, keep processed samples if needed)
+*.csv
+*.tsv
+*.xlsx
+*.json
+
+# Model files (ignore large binaries, keep scripts)
+*.h5
+*.pkl
+*.joblib
+*.onnx
+
+# Reports/outputs
+*.pdf
+*.docx
+*.pptx

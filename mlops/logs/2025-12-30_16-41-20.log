@@ -1,0 +1,12 @@
+[2025-12-30 16:41:21,855] INFO - Data Ingestion started
+[2025-12-30 16:41:21,869] INFO - Dataset read as pandas dataframe
+[2025-12-30 16:41:21,886] INFO - Raw data saved
+[2025-12-30 16:41:21,912] INFO - Ingestion of data is completed
+[2025-12-30 16:41:21,929] INFO - Read train and test data completed
+[2025-12-30 16:41:21,929] INFO - Obtaining preprocessing object
+[2025-12-30 16:41:21,930] INFO - Data Standardization completed
+[2025-12-30 16:41:21,930] INFO - Encoding of target Variable completed
+[2025-12-30 16:41:21,952] INFO - Data Transformation completed
+[2025-12-30 16:41:21,956] INFO - Preprocessor object saved
+[2025-12-30 16:41:21,958] INFO - Splitting Training and test input data
+[2025-12-30 16:41:55,590] INFO - Best model found on both training and testing dataset: XGBClassifier

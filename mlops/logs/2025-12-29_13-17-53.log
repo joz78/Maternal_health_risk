@@ -1,0 +1,9 @@
+[2025-12-29 13:17:53,990] INFO - Data Ingestion started
+[2025-12-29 13:17:54,005] INFO - Dataset read as pandas dataframe
+[2025-12-29 13:17:54,020] INFO - Raw data saved
+[2025-12-29 13:17:54,040] INFO - Ingestion of data is completed
+[2025-12-29 13:17:54,055] INFO - Read train and test data completed
+[2025-12-29 13:17:54,055] INFO - Obtaining preprocessing object
+[2025-12-29 13:17:54,055] INFO - Data Standardization completed
+[2025-12-29 13:17:54,055] INFO - Encoding of target Variable completed
+[2025-12-29 13:17:54,075] INFO - Data Transformation completed
